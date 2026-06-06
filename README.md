@@ -25,7 +25,7 @@ A cloud-based telecom customer support portal built with **Flask** and hosted on
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Shwetu09/TeleSupport-Hub-Cloud-based-telecom-support-with-Flask-on-AWS.git
+   git clone https://github.com/SrushtiSutar1702/TeleSupportHub
    cd TeleSupport-Hub-Cloud-based-telecom-support-with-Flask-on-AWS
    ```
 
@@ -68,7 +68,7 @@ A cloud-based telecom customer support portal built with **Flask** and hosted on
 
 ## 👩‍💻 Developed By
 
-**Shweta Bhosale**
+**Srushti Sutar**
 
 ---
 > Cloud-based telecom support system — Flask on AWS
